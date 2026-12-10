@@ -1,0 +1,18 @@
+[workshop]
+name = "AIVISION Spring Boot Lab"
+java_major_version = 25
+
+[project]
+group = "tn.aivision"
+artifact = "aivision-workshop"
+name = "AIVISION Workshop"
+package_name = "tn.aivision.workshop"
+packaging = "jar"
+language = "java"
+build = "maven"
+dependency = "web"
+
+[paths]
+jdk = "tools/jdk-25"
+maven = "tools/apache-maven"
+workspace = "workspace"
